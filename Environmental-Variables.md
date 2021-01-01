@@ -1,5 +1,5 @@
 # Environmental Variables
-### The environmental variables that are used to configure the app are as follows:
+### The environmental variables that are used to configure the web app are as follows:
 
 * [Client_GUID](#Client_GUID)
 * [Client_Secret](#Client_Secret)
