@@ -49,8 +49,9 @@ This is the ID of the tenant that the application registration is registered in.
 * Mandatory: `false`
 * Expected string format: `GUID`, no braces
 * Description:   
-This variable is only necessary if you would like to use a user assigned managed identity. This variable is not necessary for system assigned managed identities.
-If it is not specified, the application will attempt to retrieve a system managed identity authentication token.
+This is the Client ID, not the Object ID.   
+This variable is only necessary if you would like to use a user assigned managed identity. This variable is not necessary for system assigned managed identities.   
+If it is not specified, the application will attempt to retrieve a system managed identity authentication token.   
 If this variable is specified, the system will attempt to retrieve a access token using a user assigned managed identity.
 * Example:   
 `123e4567-e89b-12d3-a456-426614174000`
