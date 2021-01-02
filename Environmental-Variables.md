@@ -17,7 +17,7 @@
 * Expected string format: Boolean
 * Description:   
 Enables debugging features such as additional http routes.   
-See [Debug Mode](/Debug-Mode) for more information on what is enabled when this is toggled to true.
+See [Debug Mode](./Debug-Mode) for more information on what is enabled when this is toggled to true.
 * Example:   
 `true`
 
