@@ -1,0 +1,3 @@
+Additional Endpoints:
+* /envVars
+* /accessToken
