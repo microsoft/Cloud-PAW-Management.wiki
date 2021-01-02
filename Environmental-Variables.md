@@ -1,4 +1,3 @@
-# Environmental Variables
 ### The environmental variables that are used to configure the web app are as follows:
 
 * [Debug](#Debug)
