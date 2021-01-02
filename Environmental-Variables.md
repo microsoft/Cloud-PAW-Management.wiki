@@ -1,12 +1,25 @@
 # Environmental Variables
 ### The environmental variables that are used to configure the web app are as follows:
 
+* [Debug](#Debug)
 * [Client_GUID](#Client_GUID)
 * [Client_Secret](#Client_Secret)
 * [Tenant_ID](#Tenant_ID)
 * [Managed_ID_GUID](#Managed_ID_GUID)
 * [KeyVault_Name](#KeyVault_Name)
 * [KeyVault_Secret](#KeyVault_Secret)
+
+---
+
+## Debug
+
+* Mandatory: `false`
+* Expected string format: Boolean
+* Description:   
+Enables debugging features such as additional http routes.   
+See [Debug Mode](/Debug-Mode) for more information on what is enabled when this is toggled to true.
+* Example:   
+`true`
 
 ---
 
