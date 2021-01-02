@@ -5,13 +5,15 @@
 * [Client_Secret](#Client_Secret)
 * [Tenant_ID](#Tenant_ID)
 * [Managed_ID_GUID](#Managed_ID_GUID)
+* [KeyVault_Name](#KeyVault_Name)
+* [KeyVault_Secret](#KeyVault_Secret)
 
 ---
 
 ## Client_GUID
 
-* Mandatory: true
-* Expected string format: GUID, no braces
+* Mandatory: `true`
+* Expected string format: `GUID`, no braces
 * Description:   
 The Client GUID is the Application (client) ID of the application registration in Azure AD.
 * Example:   
@@ -21,10 +23,11 @@ The Client GUID is the Application (client) ID of the application registration i
 
 ## Client_Secret
 
-* Mandatory: true
-* Expected string format: String
+* Mandatory: `true`, unless specifying the `KeyVault_Name` and `KeyVault_Secret` values
+* Expected string format: `String`
 * Description:   
-The Client Secret variable is the password that was generated in the application registration.
+The Client Secret variable is the password that was generated in the application registration.   
+This value is not required when using the Key Vault name and Key Vault Secret configurations as the application will automatically pull the secret from key vault and use it.
 * Example:   
 `Lz5T42u0.PMMAZg2wn-yy.6I.5EV4n6KYc`
 
@@ -32,8 +35,8 @@ The Client Secret variable is the password that was generated in the application
 
 ## Tenant_ID
 
-* Mandatory: true
-* Expected string format: GUID, no braces
+* Mandatory: `true`
+* Expected string format: `GUID`, no braces
 * Description:   
 This is the ID of the tenant that the application registration is registered in.
 * Example:   
@@ -43,11 +46,31 @@ This is the ID of the tenant that the application registration is registered in.
 
 ## Managed_ID_GUID
 
-* Mandatory: false
-* Expected string format: GUID, no braces
+* Mandatory: `false`
+* Expected string format: `GUID`, no braces
 * Description:   
 This variable is only necessary if you would like to use a user assigned managed identity. This variable is not necessary for system assigned managed identities.
 If it is not specified, the application will attempt to retrieve a system managed identity authentication token.
 If this variable is specified, the system will attempt to retrieve a access token using a user assigned managed identity.
 * Example:   
 `123e4567-e89b-12d3-a456-426614174000`
+
+---
+
+## KeyVault_Name
+* Mandatory: `false`
+* Expected string format: `String`
+* Description:   
+The unique name of the Azure Key Vault that contains the app registration secret that you want the app to authenticate with. If you configure the `Client_Secret` and the `KeyVault_Name` at the same time, the application will throw an error as this it is a security risk to have a plain text secret stored in the app configs when a perfectly good Azure Key Vault is available. Environmental variables are not meant for storing secret materials, Key Vaults are meant for storing secret materials.
+* Example:   
+`org-key-vault-hsm`
+
+---
+
+## KeyVault_Secret
+* Mandatory: `false`
+* Expected string format: `String`
+* Description:   
+The name of the secret in the Azure Key Vault that you specified in the `KeyVault_Name` option. This option is only evaluated if the `KeyVault_Name` is configured.
+* Example:   
+`app-reg-secret`
