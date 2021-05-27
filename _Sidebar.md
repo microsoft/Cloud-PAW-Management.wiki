@@ -33,9 +33,10 @@
     </li>
     <li>Usage
         <ul>
-            <li><a href="#">Assign User to a PAW</a></li>
-            <li><a href="#">Define Device as a PAW</a></li>
-            <li><a href="#">Decommission a PAW</a></li>
+            <li><a href="#">Assign User to a PAW (coming soon)</a></li>
+            <li><a href="#">Reassign a PAW to a New User(coming soon)</a></li>
+            <li><a href="#">Define Device as a PAW (coming soon)</a></li>
+            <li><a href="#">Decommission a PAW (coming soon)</a></li>
         </ul>
     </li>
 </ul>
