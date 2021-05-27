@@ -8,7 +8,9 @@
     </ul>
   </li>
   <li>Configuration
+    <ul>
       <li><a href="https://github.com/elliot-labs/Cloud-PAW-Login-Management/wiki/Configure-Managed-Identity">Managed Identity</a></li>
       <li><a href="https://github.com/elliot-labs/Cloud-PAW-Login-Management/wiki/Environmental-Variables">Environmental Variables</a></li>
+    </ul>
   </li>
 </ul>
