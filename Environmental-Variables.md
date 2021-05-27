@@ -1,24 +1,24 @@
 ### The environmental variables that are used to configure the web app are as follows:
 
-* [Debug](#Debug)
+* [Scope_Tag](#Scope_Tag)
 * [Client_GUID](#Client_GUID)
 * [Client_Secret](#Client_Secret)
 * [Tenant_ID](#Tenant_ID)
 * [Managed_ID_GUID](#Managed_ID_GUID)
 * [KeyVault_Name](#KeyVault_Name)
 * [KeyVault_Secret](#KeyVault_Secret)
+* [Debug](#Debug)
 
 ---
 
-## Debug
+## Scope_Tag
 
-* Mandatory: `false`
-* Expected string format: Boolean
+* Mandatory: `true`
+* Expected string format: `String`, no braces
 * Description:   
-Enables debugging features such as additional http routes.   
-See [Debug Mode](./Debug-Mode) for more information on what is enabled when this is toggled to true.
+This is the Intune Scope tag that the app will be used to store the app's configurations (in the description) and to isolate its configurations from other scopes to enforce least privilege.
 * Example:   
-`true`
+`Cloud-PAW-Management-App`
 
 ---
 
@@ -87,3 +87,15 @@ The unique name of the Azure Key Vault that contains the app registration secret
 The name of the secret in the Azure Key Vault that you specified in the `KeyVault_Name` option. This option is only evaluated if the `KeyVault_Name` is configured.
 * Example:   
 `app-reg-secret`
+
+---
+
+## Debug
+
+* Mandatory: `false`
+* Expected string format: Boolean
+* Description:   
+Enables debugging features such as additional http routes.   
+See [Debug Mode](./Debug-Mode) for more information on what is enabled when this is toggled to true.
+* Example:   
+`true`
