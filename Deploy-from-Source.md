@@ -1,3 +1,3 @@
-Download the source
-Compile the source
-run command
+- Download the source
+- Compile the source
+- run command
