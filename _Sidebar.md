@@ -13,4 +13,10 @@
       <li><a href="https://github.com/elliot-labs/Cloud-PAW-Login-Management/wiki/Environmental-Variables">Environmental Variables</a></li>
     </ul>
   </li>
+<li>Usage
+    <ul>
+      <li><a href="#">Assign a user</a></li>
+      <li><a href="#">lorem ipsum</a></li>
+    </ul>
+  </li>
 </ul>
