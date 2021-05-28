@@ -1,8 +1,5 @@
-Manage security group existence - Azure AD   
-Manage device membership of above security groups - Azure AD   
+Manage security group existence and their membership (Group.ReadWrite.All) - Azure AD
 
-Manage configuration profiles - Intune   
-Manage configuration profile assignment - Intune
+Manage configuration profiles and their assignment (DeviceManagementConfiguration.ReadWrite.All) - Intune   
 
-?Manage Administrative units? - AzureAD   
-?Sync Users to Administrative Units? - Azure AD
+?Manage Administrative units and sync user(s)? (AdministrativeUnit.ReadWrite.All) - AzureAD
