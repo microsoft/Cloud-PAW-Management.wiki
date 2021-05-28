@@ -25,7 +25,7 @@ If the scope tag does not exist, it will be created automatically.
 
 ## Client_GUID
 
-* Mandatory: `true`
+* Mandatory: `true`, unless using a `Managed Identity`
 * Expected string format: `GUID`, no braces
 * Description:   
 The Client GUID is the Application (client) ID of the application registration in Azure AD.
@@ -36,7 +36,7 @@ The Client GUID is the Application (client) ID of the application registration i
 
 ## Client_Secret
 
-* Mandatory: `true`, unless specifying the `KeyVault_Name` and `KeyVault_Secret` values
+* Mandatory: `true`, unless specifying the `KeyVault_Name` and `KeyVault_Secret` values or using a `Managed Identity`
 * Expected string format: `String`
 * Description:   
 The Client Secret variable is the password that was generated in the application registration.   
@@ -48,7 +48,7 @@ This value is not required when using the Key Vault name and Key Vault Secret co
 
 ## Tenant_ID
 
-* Mandatory: `true`
+* Mandatory: `true`, unless using a `Managed Identity`
 * Expected string format: `GUID`, no braces
 * Description:   
 This is the ID of the tenant that the application registration is registered in.
@@ -75,7 +75,8 @@ If this variable is specified, the system will attempt to retrieve a access toke
 * Mandatory: `false`
 * Expected string format: `String`
 * Description:   
-The unique name of the Azure Key Vault that contains the app registration secret that you want the app to authenticate with. If you configure the `Client_Secret` and the `KeyVault_Name` at the same time, the application will throw an error as this it is a security risk to have a plain text secret stored in the app configs when a perfectly good Azure Key Vault is available. Environmental variables are not meant for storing secret materials, Key Vaults are meant for storing secret materials.
+The unique name of the Azure Key Vault that contains the app registration secret that you want the app to authenticate with. If you configure the `Client_Secret` and the `KeyVault_Name` at the same time, the application will throw an error as this it is a security risk to have a plain text secret stored in the app configs when a perfectly good Azure Key Vault is available. Environmental variables are not meant for storing secret materials, Key Vaults are meant for storing secret materials.   
+This configuration is not necessary if using Managed Identity to authenticate. Managed Identity is the best way to authenticate as there is no secret material for a malicious entity to steal.
 * Example:   
 `org-key-vault-hsm`
 
