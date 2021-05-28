@@ -26,8 +26,8 @@
                     Identity</a>
             </li>
             <li>
-                <a href="https://github.com/elliot-labs/Cloud-PAW-Login-Management/wiki/Environmental-Variables">Environmental
-                    Variables</a>
+                <a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Environmental-Variables-Reference">Environmental
+                    Variables Reference</a>
             </li>
         </ul>
     </li>
