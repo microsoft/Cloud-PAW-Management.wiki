@@ -29,6 +29,9 @@
                 <a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Environmental-Variables-Reference">Environmental
                     Variables Reference</a>
             </li>
+            <li>
+                <a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Scope-Tag-Data-Format">Scope Tag Data Format</a>
+            </li>
         </ul>
     </li>
     <li>Usage
