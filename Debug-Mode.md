@@ -7,12 +7,13 @@ Enabling debug mode is a security risk, only enable it in a dev environment with
 Additional Endpoints:
 - /envVars
 - /accessToken
-- /roleScopeTag
-- /roleScopeTag
-- /deviceConfiguration
-- /deviceGroupPolicyConfiguration
-- /group
-- /user
+- /testPost
+- /roleScopeTag[/<guid>]
+- /deviceConfiguration[/<guid>]
+- /deviceGroupPolicyConfiguration[/<guid>]
+- /group[/<guid>]
+- /user[/<upn/guid>]
+- /adminUnit[/<guid>]
 
 Output Data:
 - lorem ipsum
