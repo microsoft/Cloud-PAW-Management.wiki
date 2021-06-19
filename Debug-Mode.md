@@ -8,7 +8,7 @@ Additional Endpoints:
 - /envVars
 - /accessToken
 - /testPost
-- /roleScopeTag[/`<guid>`]
+- /roleScopeTag[/`<number>`]
 - /deviceConfiguration[/`<guid>`]
 - /deviceGroupPolicyConfiguration[/`<guid>`]
 - /group[/`<guid>`]
