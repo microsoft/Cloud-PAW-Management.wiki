@@ -8,12 +8,12 @@ Additional Endpoints:
 - /envVars
 - /accessToken
 - /testPost
-- /roleScopeTag[/<guid>]
-- /deviceConfiguration[/<guid>]
-- /deviceGroupPolicyConfiguration[/<guid>]
-- /group[/<guid>]
-- /user[/<upn/guid>]
-- /adminUnit[/<guid>]
+- /roleScopeTag[/`<guid>`]
+- /deviceConfiguration[/`<guid>`]
+- /deviceGroupPolicyConfiguration[/`<guid>`]
+- /group[/`<guid>`]
+- /user[/`<upn | guid>`]
+- /adminUnit[/`<guid>`]
 
 Output Data:
 - lorem ipsum
