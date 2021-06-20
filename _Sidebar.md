@@ -2,19 +2,19 @@
     <li>Deployment
         <ul>
             <li>
-                <a href="https://github.com/elliot-labs/Cloud-PAW-Login-Management/wiki/Deploy-from-Source">Deploy From
+                <a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Deploy-from-Source">Deploy From
                     Source</a>
             </li>
             <li>
-                <a href="https://github.com/elliot-labs/Cloud-PAW-Login-Management/wiki/Deploy-to-Azure-App-Service">Deploy
+                <a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Deploy-to-Azure">Deploy
                     to Azure</a>
             </li>
             <li>
-                <a href="https://github.com/elliot-labs/Cloud-PAW-Login-Management/wiki/Deploy-to-Container">Deploy to
+                <a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Deploy-to-Container">Deploy to
                     Container</a>
             </li>
             <li>
-                <a href="https://github.com/elliot-labs/Cloud-PAW-Login-Management/wiki/Required-Graph-API-Permissions">Required
+                <a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Required-Graph-API-Permissions">Required
                     Graph API Permissions</a>
             </li>
         </ul>
@@ -22,7 +22,7 @@
     <li>Configuration
         <ul>
             <li>
-                <a href="https://github.com/elliot-labs/Cloud-PAW-Login-Management/wiki/Configure-Managed-Identity">Managed
+                <a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Configure-Managed-Identity">Managed
                     Identity</a>
             </li>
             <li>
