@@ -44,5 +44,11 @@
             <li><a href="#">Define Device as a PAW (coming soon)</a></li>
             <li><a href="#">Decommission a PAW (coming soon)</a></li>
         </ul>
+    <li> Project Structure
+        <ul>
+            <li><a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Version-Roadmap">Version Roadmap</a></li>
+            <li><a href="#">Contribution Guide (Coming Soon)</a></li>
+        </ul>
     </li>
+
 </ul>
