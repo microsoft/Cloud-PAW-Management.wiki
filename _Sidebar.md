@@ -37,12 +37,15 @@
             </li>
         </ul>
     </li>
-    <li>Usage
+    <li>Usage (Coming Soon)
         <ul>
-            <li><a href="#">Assign User to a PAW (coming soon)</a></li>
-            <li><a href="#">Reassign a PAW to a New User(coming soon)</a></li>
-            <li><a href="#">Define Device as a PAW (coming soon)</a></li>
-            <li><a href="#">Decommission a PAW (coming soon)</a></li>
+            <li>REST API</li>
+            <li>Architecture Auto Deployment</li>
+            <li>PAW Lifecycle Management</li>
+            <li>SILO Management</li>
+            <li>Configuration Health Check</li>
+            <li>In-app Permissions/RBAC/IAM</li>
+            <li>Updating the App</li>
         </ul>
     <li>Project Structure
         <ul>
