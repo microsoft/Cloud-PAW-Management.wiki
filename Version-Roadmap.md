@@ -15,9 +15,10 @@ E.g. additional documentation.
 2. [User Interface](#User-Interface)
 3. [Auto Deployment](#Auto-Deployment) 
 4. [SILO Model](#SILO-Model)
-5. [On-Prem Support](#On-Prem-Support)
-6. [Updater](#Updater)
-7. [Configuration Health Check](#Policy-Health-Check)
+5. [In App User Roles](#In-App-User-Roles)
+6. [On-Prem Support](#On-Prem-Support)
+7. [Updater](#Updater)
+8. [Configuration Health Check](#Policy-Health-Check)
 
 ### Asynchronous new features:
 * [Continuous Integration](#Continuous-Integration)
@@ -82,6 +83,22 @@ Not all workloads support JIT.
 E.G. Serial connection to networking systems (not SSH).   
 This usually requires specialized software and Endpoint Manager can't deploy the app as soon as the user gets elevated, by default endpoint manager checks for changes to configuration every 8 hours.
 In these cases acceptable risk needs to be evaluated/re-evaluated as these workloads reduce security as permissions would be permanently assigned, which comes with less auditability.
+
+---
+
+## In App User Roles
+
+Users can be configured to have access to only certain sections of the app.   
+This is also be useful for delegating control over certain logical containers such as SILOs to certain groups.   
+This helps with IAM logical scalability, not just the hosting platform scalability.
+
+Three levels of delegation are supported:
+* Owner
+  * Can read/write and change permissions
+* Contributor
+  * Can read/write
+* Reader
+  * Can read
 
 ---
 
