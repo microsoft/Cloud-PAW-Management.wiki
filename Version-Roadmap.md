@@ -21,11 +21,11 @@ E.g. additional documentation.
 
 ### Asynchronous new features:
 * [Continuous Integration](#Continuous-Integration)
-    * [SDL Tooling](#SDL-Tooling)
+  * [SDL Tooling](#SDL-Tooling)
+  * [Automated Tests](#Automated-Tests)
 * [Additional Deployment Methods](#Additional-Deployment-Methods)
 * [Documentation](#Documentation)
 * [OpenAPI Integration](#OpenAPI-Integration)
-* [Automated Tests](#Automated-Tests)
 
 ---
 
@@ -133,6 +133,15 @@ Checks like static and dynamic code analysis, vulnerability assessments, and aut
 
 ---
 
+## Automated Tests
+
+Automated tests are critical for quickly validating if a change breaks something.   
+This will reduce bugs and manual testing.
+
+This will be integrated into the Ci/CD pipeline.
+
+---
+
 ## Additional Deployment Methods
 
 Ease of deployment to make deployment accessible to everyone is a corner stone of this project.   
@@ -164,12 +173,3 @@ All features documented, even the dev/debug interfaces.
 Since the app can also act as an API, auto documentation of the API and a way to easily consume the API is critical for other projects to integrate into.   
 OpenAPI will be the standard adopted to facilitate ease of API Consumption.   
 https://www.openapis.org/
-
----
-
-## Automated Tests
-
-Automated tests are critical for quickly validating if a change breaks something.   
-This will reduce bugs and manual testing.
-
-This will be integrated into the Ci/CD pipeline.
