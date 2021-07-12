@@ -49,9 +49,9 @@
         </ul>
     <li>Project Structure
         <ul>
-            <li><a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Version-Roadmap">Version Roadmap</a>
-            </li>
+            <li><a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Version-Roadmap">Version Roadmap</a></li>
             <li><a href="#">Contribution Guide (Coming Soon)</a></li>
+            <li><a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/File-Structure">File Structure</a></li>
         </ul>
     </li>
 </ul>
