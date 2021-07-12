@@ -14,6 +14,7 @@ Additional Endpoints:
 - /group[/`<guid>`]
 - /user[/`<upn | guid>`]
 - /adminUnit[/`<guid>`]
+- /settingsCatalog[/`<guid`>]
 
 Output Data:
 - lorem ipsum
