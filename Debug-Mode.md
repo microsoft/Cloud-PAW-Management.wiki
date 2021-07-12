@@ -5,6 +5,7 @@ Enabling debug mode is a security risk, only enable it in a dev environment with
 ---
 
 Additional Endpoints:
+- /stop
 - /envVars
 - /accessToken
 - /testPost
