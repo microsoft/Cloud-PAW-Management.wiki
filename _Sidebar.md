@@ -47,11 +47,12 @@
             <li>In-app Permissions/RBAC/IAM</li>
             <li>Updating the App</li>
         </ul>
-    <li>Project Structure
+    <li>Dev Zone
         <ul>
             <li><a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Version-Roadmap">Version Roadmap</a></li>
             <li><a href="#">Contribution Guide (Coming Soon)</a></li>
             <li><a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/File-Structure">File Structure</a></li>
+            <li><a href="https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Continuous-Integration">Continous Integration</a></li>
         </ul>
     </li>
 </ul>
