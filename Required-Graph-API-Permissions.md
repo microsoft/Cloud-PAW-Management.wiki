@@ -19,7 +19,7 @@ Please **do not assign any** of the permissions found there.
 - `DeviceManagementRBAC.ReadWrite.All`   
    Used to manage the scope tag that the app uses as well as store the app's config in the specified scope tag to eliminate the need for a DB.
 - `RoleManagement.ReadWrite.Directory`   
-   Used to manage role assigned security groups (SGs that cane have AAD Roles assigned to them.
+   Used to manage role assigned security groups (SGs that can have AAD Roles assigned to them).
 
 ---
 
