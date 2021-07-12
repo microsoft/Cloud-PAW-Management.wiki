@@ -1,4 +1,13 @@
-## The below permissions are necessary for operation of the app.
+# Overview
+
+The below Microsoft Graph API permissions are necessary for the operation of this web app.   
+To grant these permissions, you will need to have [Global Administrator](https://docs.microsoft.com/en-us/azure/active-directory/roles/permissions-reference#groups-administrator) rights in Azure AD.   
+
+The [Dev Zone](#dev-zone) is only for devs building new features.   
+Please **do not assign any** of the permissions found there.   
+
+# Permission List
+
 - `User.Read.All`   
    Used to list all users so that they can be added to security groups and device configurations.
 - `Group.ReadWrite.All`   
@@ -11,5 +20,12 @@
    Used to manage the scope tag that the app uses as well as store the app's config in the specified scope tag to eliminate the need for a DB.
 - `RoleManagement.ReadWrite.Directory`   
    Used to manage role assigned security groups (SGs that cane have AAD Roles assigned to them.
-- ?`AdministrativeUnit.ReadWrite.All`?   
-   Used to manage Administrative Units and sync user(s) to the specified AUs in Azure AD.
+
+---
+
+# Dev Zone
+
+**Do not assign** these permissions, these features are not implemented and may never be implemented!
+
+- `AdministrativeUnit.ReadWrite.All`   
+   Could be used to manage AAD Administrative Units and sync user(s) to the specified AUs.
