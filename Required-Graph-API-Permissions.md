@@ -20,6 +20,8 @@ Please **do not assign any** of the permissions found there.
    Used to manage the scope tag that the app uses as well as store the app's config in the specified scope tag to eliminate the need for a DB.
 - `RoleManagement.ReadWrite.Directory`   
    Used to manage role assigned security groups (SGs that can have AAD Roles assigned to them).
+- `Policy.ReadWrite.ConditionalAccess`   
+   Used to manage the conditional access policies for individual users during the lifecycle management and for when the initial deployment occurs to implement health checks, and identity partitioning.
 
 ---
 
