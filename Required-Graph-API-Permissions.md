@@ -1,10 +1,7 @@
 # Overview
 
 The below Microsoft Graph API permissions are necessary for the operation of this web app.   
-To grant these permissions, you will need to have [Global Administrator](https://docs.microsoft.com/en-us/azure/active-directory/roles/permissions-reference#groups-administrator) rights in Azure AD.   
-
-The [Dev Zone](#dev-zone) is only for devs building new features.   
-Please **do not assign any** of the permissions found there.   
+To grant these permissions, you will need to have [Global Administrator](https://docs.microsoft.com/en-us/azure/active-directory/roles/permissions-reference#groups-administrator) rights in Azure AD.      
 
 # Permission List
 
