@@ -20,14 +20,6 @@ Please **do not assign any** of the permissions found there.
    Used to manage the scope tag that the app uses as well as store the app's config in the specified scope tag to eliminate the need for a DB.
 - `RoleManagement.ReadWrite.Directory`   
    Used to manage role assigned security groups (SGs that can have AAD Roles assigned to them).
-- `Policy.ReadWrite.ConditionalAccess`   
-   Used to manage the conditional access policies for individual users during the lifecycle management and for when the initial deployment occurs to implement health checks, and identity partitioning.
-
----
-
-# Dev Zone
-
-**Do not assign** these permissions, these features are not implemented and may never be implemented!
-
-- `AdministrativeUnit.ReadWrite.All`   
-   Could be used to manage AAD Administrative Units and sync user(s) to the specified AUs.
+- `Policy.Read.All` and `Policy.ReadWrite.ConditionalAccess`   
+   Used to manage the conditional access policies for individual users during the lifecycle management and for when the initial deployment occurs to implement health checks, and identity partitioning.   
+_`Policy.Read.All` is necessary due to a known issue with the current Graph API, in the future `Policy.ReadWrite.ConditionalAccess` is all that will be necessary: https://docs.microsoft.com/en-us/graph/known-issues#permissions_
