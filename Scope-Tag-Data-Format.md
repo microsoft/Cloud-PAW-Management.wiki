@@ -9,7 +9,7 @@ The maximum size of the description field is `1024` characters (including whites
 - [PAWSecGrp](#PAWSecGrp)
 - [UsrSecGrp](#UsrSecGrp)
 - [SiloRootGrp](#SiloRootGrp)
-- [DevIdentCondPol](#DevIdentCondPol)
+- [BrkGls](#BrkGls)
 
 ### Example Config:
 
@@ -17,7 +17,7 @@ The maximum size of the description field is `1024` characters (including whites
 PAWSecGrp=9ed1e179-e179-9ed1-79e1-d19e79e1d19e
 UsrSecGrp=9ed1e179-e179-9ed1-79e1-d19e79e1d19e
 SiloRootGrp=9ed1e179-e179-9ed1-79e1-d19e79e1d19e
-DevIdentCondPol=9ed1e179-e179-9ed1-79e1-d19e79e1d19e
+BrkGls=9ed1e179-e179-9ed1-79e1-d19e79e1d19e
 ```
 
 ---
@@ -63,15 +63,15 @@ This security group should not be the same as the privileged users group that li
 
 ---
 
-### DevIdentCondPol
+### BrkGls
 **Expected Data:**   
-This is the GUID of the Conditional Access policy that manages device identity enforcement.
+This is the GUID of the "Break Glass" security group that contains all of the break glass accounts to be excluded.
 
 **Description:**   
-This is the conditional access policy that can do hardware enforcement.   
-The PAW Management app will maintain a list of current PAWs and use this conditional access policy to enforce that logins are happening from the proper devices rather than from unauthorized hardware.
+Emergency access accounts help restrict privileged access within an Azure AD organization. These accounts are highly privileged and aren't assigned to specific individuals. Emergency access accounts are limited to emergency for "break glass" scenarios where normal administrative accounts can't be used. Ensure that you control and reduce the emergency account's usage to only that time for which it's necessary.   
+This configuration excludes the break glass accounts from the security that is applied by this app.
 
 **Example:**   
-`DevIdentCondPol=9ed1e179-e179-9ed1-79e1-d19e79e1d19e`
+`BrkGls=9ed1e179-e179-9ed1-79e1-d19e79e1d19e`
 
 ---
