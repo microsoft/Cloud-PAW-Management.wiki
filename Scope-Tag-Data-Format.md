@@ -10,6 +10,7 @@ The maximum size of the description field is `1024` characters (including whites
 - [UsrSecGrp](#UsrSecGrp)
 - [SiloRootGrp](#SiloRootGrp)
 - [BrkGls](#BrkGls)
+- [UsrTag](#UsrTag)
 
 ### Example Config:
 
@@ -18,6 +19,7 @@ PAWSecGrp=9ed1e179-e179-9ed1-79e1-d19e79e1d19e
 UsrSecGrp=9ed1e179-e179-9ed1-79e1-d19e79e1d19e
 SiloRootGrp=9ed1e179-e179-9ed1-79e1-d19e79e1d19e
 BrkGls=9ed1e179-e179-9ed1-79e1-d19e79e1d19e
+UsrTag=9ed1e179-e179-9ed1-79e1-d19e79e1d19e
 ```
 
 ---
@@ -73,5 +75,18 @@ This configuration excludes the break glass accounts from the security that is a
 
 **Example:**   
 `BrkGls=9ed1e179-e179-9ed1-79e1-d19e79e1d19e`
+
+---
+
+### UsrTag
+**Expected Data:**   
+The GUID of the Security Group that contains all of the privileged users.
+
+**Description:**   
+This security group only contains users. Specifically all of the privileged (priv) users.   
+This group is assigned a permanent Azure AD role so that when the priv user logs into a Windows machine, the role's SID is exposed to the local machine. This can then be used to block authentication.
+
+**Example:**   
+`UsrTag=9ed1e179-e179-9ed1-79e1-d19e79e1d19e`
 
 ---
