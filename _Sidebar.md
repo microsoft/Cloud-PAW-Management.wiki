@@ -1,20 +1,20 @@
 <ul>
     <li>Deployment
         <ul>
-            <li><a href="./wiki/Deploy-to-Azure">Deploy to Azure</a> (todo, Preferred)</li>
-            <li><a href="./wiki/Deploy-to-Container">Deploy to Container</a> (todo)</li>
-            <li><a href="./wiki/Deploy-to-Windows">Deploy to Windows</a> (todo)</li>
-            <li><a href="./wiki/Deploy-to-Linux">Deploy to Linux</a> (todo)</li>
-            <li><a href="./wiki/Deploy-from-Source">Deploy From Source</a> (todo)</li>
-            <li><a href="./wiki/Required-Graph-API-Permissions">Required Graph API Permissions</a></li>
+            <li><a href="./Deploy-to-Azure">Deploy to Azure</a> (todo, Preferred)</li>
+            <li><a href="./Deploy-to-Container">Deploy to Container</a> (todo)</li>
+            <li><a href="./Deploy-to-Windows">Deploy to Windows</a> (todo)</li>
+            <li><a href="./Deploy-to-Linux">Deploy to Linux</a> (todo)</li>
+            <li><a href="./Deploy-from-Source">Deploy From Source</a> (todo)</li>
+            <li><a href="./Required-Graph-API-Permissions">Required Graph API Permissions</a></li>
         </ul>
     </li>
     <li>Configuration
         <ul>
-            <li><a href="./wiki/Configure-Managed-Identity">Managed Identity</a></li>
-            <li><a href="./wiki/Environmental-Variables-Reference">Environmental Variables Reference</a></li>
-            <li><a href="./wiki/Scope-Tag-Data-Format">Scope Tag Data Format</a></li>
-            <li><a href="./wiki/Debug-Mode">Debug Mode</a> (todo)</li>
+            <li><a href="./Configure-Managed-Identity">Managed Identity</a></li>
+            <li><a href="./Environmental-Variables-Reference">Environmental Variables Reference</a></li>
+            <li><a href="./Scope-Tag-Data-Format">Scope Tag Data Format</a></li>
+            <li><a href="./Debug-Mode">Debug Mode</a> (todo)</li>
         </ul>
     </li>
     <li>Usage (todo)
@@ -29,10 +29,10 @@
         </ul>
     <li>Dev Zone
         <ul>
-            <li><a href="./wiki/Version-Roadmap">Version Roadmap</a></li>
+            <li><a href="./Version-Roadmap">Version Roadmap</a></li>
             <li><a href="#">Contribution Guide</a> (todo)</li>
-            <li><a href="./wiki/File-Structure">File Structure</a> (todo)</li>
-            <li><a href="./wiki/Continuous-Integration">Continous Integration</a></li>
+            <li><a href="./File-Structure">File Structure</a> (todo)</li>
+            <li><a href="./Continuous-Integration">Continous Integration</a></li>
         </ul>
     </li>
 </ul>
