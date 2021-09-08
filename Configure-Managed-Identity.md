@@ -20,7 +20,7 @@ To create any type of Managed Identity, follow this guide:
 https://docs.microsoft.com/en-us/azure/app-service/overview-managed-identity
 
 If you decide to use a `User Assigned Managed Identity`, you will need to tell the app that you are using one as the Azure fabric exposes it differently to the resource compared to a `System Assigned Managed Identity`.   
-Configure the [Environmental Variable: Managed Identity GUID](https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Environmental-Variables-Reference#Managed_ID_GUID) on the App Service so that the web app can use the `User Assigned Managed Identity`.
+Configure the [Environmental Variable: Managed Identity GUID](https://github.com/microsoft/Cloud-PAW-Management/wiki/Environmental-Variables-Reference#Managed_ID_GUID) on the App Service so that the web app can use the `User Assigned Managed Identity`.
 
 # Assign Permissions to the Managed Identity
 Now that you have been created a Managed Identity, now we need to grant it the Graph API permissions.   
@@ -30,7 +30,7 @@ https://github.com/elliot-huffman/Powershell-Doodads/blob/Dev-work/Apps/Azure%20
 
 The PowerShell app will graphically list all the managed identities, let you select one, then graphically list all the Graph API permissions you can assign it.   
 Assign the permissions listed here:   
-https://github.com/elliot-labs/Cloud-PAW-Management/wiki/Required-Graph-API-Permissions
+https://github.com/microsoft/Cloud-PAW-Management/wiki/Required-Graph-API-Permissions
 
 For more information on how the PowerShell app works, check out this MS Docs article:   
 https://docs.microsoft.com/en-us/azure/active-directory/managed-identities-azure-resources/how-to-assign-app-role-managed-identity-powershell
