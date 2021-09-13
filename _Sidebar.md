@@ -27,6 +27,7 @@
             <li>Configuration Health Check</li>
             <li>In-app Permissions/RBAC/IAM</li>
             <li>Updating the App</li>
+            <li><a href="./Workflows">Workflows</a></li>
         </ul>
     <li>Dev Zone
         <ul>
