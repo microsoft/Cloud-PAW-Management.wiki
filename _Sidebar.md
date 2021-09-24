@@ -37,4 +37,5 @@
             <li><a href="./Continuous-Integration">Continuous Integration</a></li>
         </ul>
     </li>
+    <li>Troubleshooting (Coming Soon)</li>
 </ul>
