@@ -4,8 +4,8 @@ The rest API is where all of the magic happens. The user interface calls methods
 This page will document the Rest API.
 
 Quick Links:
-- (Lifecycle Management)[#lifecycle-management]
-- (Deployment Engine)[#deployment-engine]
+- [Lifecycle Management](#lifecycle-management)
+- [Deployment Engine](#deployment-engine)
 
 ---
 
