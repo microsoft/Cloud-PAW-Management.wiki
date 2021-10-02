@@ -7,14 +7,14 @@ Order of the description's items does not matter, the below config is displayed 
 ### The current configuration specification lays out the below sections:
 - [CommissionedDate](#CommissionedDate)
 - [Type](#Type)
-- [AssignmentList](#AssignmentList)
+- [UserAssignment](#UserAssignment)
 
 ### Example Config:
 
 ```
 CommissionedDate=2021-10-02T20:59:41.944Z
 Type=Privileged
-AssignmentList=12345678-e179-9ed1-79e1-d19e79e1d19e
+UserAssignment=12345678-e179-9ed1-79e1-d19e79e1d19e
 ```
 
 ---
@@ -46,13 +46,13 @@ This field only accepts the following values: `Privileged`, `Developer`, `Tactic
 
 ---
 
-### AssignmentList
+### UserAssignment
 **Expected Data:**   
 The GUID of the settings catalog that controls the assignment of user accounts for the specified PAW.
 
 **Description:**   
 The settings catalog keeps track of the user accounts that are allowed to log into the PAW.   
-This property is just a pointer to the relavant settings catalog.
+This property is just a pointer to the relevant settings catalog.
 
 **Example:**   
-`AssignmentList=12345678-e179-9ed1-79e1-d19e79e1d19e`
+`UserAssignment=12345678-e179-9ed1-79e1-d19e79e1d19e`
