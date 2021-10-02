@@ -12,9 +12,7 @@ Order of the description's items does not matter, the below config is displayed 
 ### Example Config:
 
 ```
-CommissionedDate=2021-10-02T20:59:41.944Z
-Type=Privileged
-UserAssignment=12345678-e179-9ed1-79e1-d19e79e1d19e
+CommissionedDate=2021-10-02T20:59:41.944Z,Type=Privileged,UserAssignment=12345678-e179-9ed1-79e1-d19e79e1d19e
 ```
 
 ---
