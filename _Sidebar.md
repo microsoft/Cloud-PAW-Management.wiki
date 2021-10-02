@@ -18,15 +18,15 @@
             <li><a href="./Identity-Reference">Identity Reference</a> (todo)</li>
         </ul>
     </li>
-    <li>Usage (todo)
+    <li>Usage
         <ul>
-            <li>REST API</li>
-            <li>Architecture Auto Deployment</li>
-            <li>PAW Lifecycle Management</li>
-            <li>SILO Management</li>
-            <li>Configuration Health Check</li>
-            <li>In-app Permissions/RBAC/IAM</li>
-            <li>Updating the App</li>
+            <li><a href="./REST-API">REST API</a></li>
+            <li>Architecture Auto Deployment (todo)</li>
+            <li>PAW Lifecycle Management (todo)</li>
+            <li>SILO Management (todo)</li>
+            <li>Configuration Health Check (todo)</li>
+            <li>In-app Permissions/RBAC/IAM (todo)</li>
+            <li>Updating the App (todo)</li>
             <li><a href="./Workflows">Workflows</a></li>
         </ul>
     <li>Dev Zone
