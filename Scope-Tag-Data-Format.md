@@ -1,6 +1,6 @@
 ### Overview
 
-The application stores its configuration in the Microsoft Endpoint Manager scope tag description field rather than needing to store it in a database.   
+The application stores its core configuration in the Microsoft Endpoint Manager scope tag description field rather than needing to store it in a database.   
 Because of this, do not change the scope tag that was configured by the application, otherwise you could cause issues with the management of your PAWs.   
 Order of the description's items does not matter, the below config is displayed in a logical order, but the actual values may be in any order depending on the initialization of features and which order they were turned on.   
 The maximum size of the description field is `1024` characters (including whitespaces and newlines).
