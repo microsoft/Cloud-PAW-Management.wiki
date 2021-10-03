@@ -1,6 +1,5 @@
-# Overview
-
-Description here..
+The workflows diagram is useful for providing understanding of the inner processes of the application.   
+This page documents the workflows for all of the automation and logic of the application.
 
 Jump to section:
 * [Configuration Engine - Initialization](#configuration-engine---initialization)
