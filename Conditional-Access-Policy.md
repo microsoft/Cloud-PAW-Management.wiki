@@ -5,6 +5,7 @@ Quick Links:
 - [Paw - Compliance](#paw---compliance)
 - [Paw - User Risk](#paw---user-risk)
 - [Paw - Sign-in Risk](#paw---sign-in-risk)
+- [Paw - OS Enforcement](#paw---os-enforcement)
 
 ## Paw - Compliance
 - **Setting Name:** Paw - Compliance
@@ -38,3 +39,14 @@ If a sign-in risk of Low/Medium/High is detected, it will block the sign in
 Azure AD Groups: PAW Devices & Privileged Users
 - **When the policy triggers:**   
 When a user in the PAW Devices or Privileged User group attempts to access any cloud app with a sign-in risk of Low/Medium/High, their sign in will be blocked. 
+
+## Paw - OS Enforcement
+- **Setting Name:** Paw - OS Enforcement
+- **Description:**   
+Prevents signing in if user is NOT using Windows OS
+- **Why it is needed (what does it secure against):**   
+Ensures sign ins are only coming from Windows OS machines
+- **Who this applies to:**   
+Azure AD Groups: PAW Devices & Privileged Users
+- **When the policy triggers:**   
+A sign in will be blocked if a user in PAW Devices or Privileged Users attempts to sign into any cloud app from a NON Windows OS
