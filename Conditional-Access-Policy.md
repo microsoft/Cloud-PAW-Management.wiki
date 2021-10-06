@@ -6,6 +6,7 @@ Quick Links:
 - [Paw - User Risk](#paw---user-risk)
 - [Paw - Sign-in Risk](#paw---sign-in-risk)
 - [Paw - OS Enforcement](#paw---os-enforcement)
+- [Paw - Location](#paw--location)
 
 ## Paw - Compliance
 - **Setting Name:** Paw - Compliance
@@ -50,3 +51,14 @@ Ensures sign ins are only coming from Windows OS machines
 Azure AD Groups: PAW Devices & Privileged Users
 - **When the policy triggers:**   
 A sign in will be blocked if a user in PAW Devices or Privileged Users attempts to sign into any cloud app from a NON Windows OS
+
+## Paw - Location
+- **Setting Name:** Paw - Location
+- **Description:**   
+Prevents signing in if user is NOT in the United States
+- **Why it is needed (what does it secure against):**   
+Ensures sign ins are only coming from United States based IPs
+- **Who this applies to:**   
+Azure AD Groups: PAW Devices & Privileged Users
+- **When the policy triggers:**   
+A sign in will be blocked if a user in PAW Devices or Privileged Users attempts to sign into any cloud app from outside the United States
