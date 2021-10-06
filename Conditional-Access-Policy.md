@@ -6,7 +6,11 @@ Quick Links:
 - [Paw - User Risk](#paw---user-risk)
 - [Paw - Sign-in Risk](#paw---sign-in-risk)
 - [Paw - OS Enforcement](#paw---os-enforcement)
-- [Paw - Location](#paw--location)
+- [Paw - Location](#paw---location)
+- [Paw - Legacy Auth](#paw---legacy-auth)
+- [Paw - Hardware Enforcement](#paw---hardware-enforcement)
+- [Paw - MCAS](#paw---mcas)
+- [Paw - MFA](#paw---mfa)
 
 ## Paw - Compliance
 - **Setting Name:** Paw - Compliance
@@ -62,3 +66,50 @@ Ensures sign ins are only coming from United States based IPs
 Azure AD Groups: PAW Devices & Privileged Users
 - **When the policy triggers:**   
 A sign in will be blocked if a user in PAW Devices or Privileged Users attempts to sign into any cloud app from outside the United States
+
+## Paw - Legacy Auth
+- **Setting Name:** Paw - Legacy Auth
+- **Description:**   
+Prevents signing in if user is utilizing legacy authentication such as Exchange ActiveSync, POP, IMAP, SMTP. 
+- **Why it is needed (what does it secure against):**   
+Ensures sign ins are only coming from modern authentication.
+- **Who this applies to:**   
+Azure AD Groups: PAW Devices & Privileged Users
+- **When the policy triggers:**   
+A sign in will be blocked if a user in PAW Devices or Privileged Users attempts to sign into any cloud app utilizing legacy authentication
+
+## Paw - Hardware Enforcement
+- **Setting Name:** Paw - Hardware Enforcement
+- **Description:**   
+Prevents signing in if user is not signing in from a PAW configured device. Devices must meet the naming convention set through Intune Autopilot and a custom extension attribute to be allowed sign in from this policy.
+- **Why it is needed (what does it secure against):**   
+Ensures sign ins are only coming from PAW configured devices
+- **Who this applies to:**   
+Azure AD Groups: PAW Devices & Privileged Users
+- **When the policy triggers:**   
+A sign in will be blocked if a user in PAW Devices or Privileged Users attempts to sign into any cloud app utilizing a device not meeting the custom extension attribute and not falling under the autopilot naming convention.
+
+## Paw - MCAS
+- **Setting Name:** Paw - MCAS
+- **Description:**   
+Sends all cloud sessions over to Microsoft Cloud App Security
+- **Why it is needed (what does it secure against):**   
+Ensures sessions are going over to Microsoft Cloud App Security for tracking, additional policy configuration, and security controls.
+- **Who this applies to:**   
+Azure AD Groups: PAW Devices & Privileged Users
+- **When the policy triggers:**   
+When any user from PAW Devices or Privileged Users accesses any cloud app.
+
+
+## Paw - MFA
+- **Setting Name:** Paw - MFA
+- **Description:**   
+Requires a multi-factor credential when signing in. 
+- **Why it is needed (what does it secure against):**   
+Ensures sign ins are protected through multi-factor authentication
+- **Who this applies to:**   
+Azure AD Groups: PAW Devices & Privileged Users
+- **When the policy triggers:**   
+All sign-ins by members of PAW Devices and Privileged Users will require a MFA token
+
+
