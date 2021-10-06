@@ -30,6 +30,12 @@
             <li>Updating the App (todo)</li>
             <li><a href="./Workflows">Workflows</a></li>
         </ul>
+    </li>
+    <li>Policy List
+        <ul>
+            <li><a href="./Conditional-Access-Policy">REST API</a></li>
+        </ul>
+    </li>
     <li>Dev Zone
         <ul>
             <li><a href="./Version-Roadmap">Version Roadmap</a></li>
