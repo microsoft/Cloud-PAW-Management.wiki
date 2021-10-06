@@ -4,6 +4,7 @@ Below are the list of policies that are automatically deployed and why they are 
 Quick Links:
 - [Paw - Compliance](#paw---compliance)
 - [Paw - User Risk](#paw---user-risk)
+- [Paw - Sign-in Risk](#paw---sign-in-risk)
 
 ## Paw - Compliance
 - **Setting Name:** Paw - Compliance
@@ -19,10 +20,21 @@ When a user in the PAW Devices or Privileged User group attempts to access any c
 ## Paw - User Risk
 - **Setting Name:** Paw - User Risk
 - **Description:**   
-Prevents signing in if user has a sign in risk of Low/Medium/High
+Prevents signing in if user has a user risk of Low/Medium/High
 - **Why it is needed (what does it secure against):**   
 If a user risk of Low/Medium/High is detected, it will block the sign in
 - **Who this applies to:**   
 Azure AD Groups: PAW Devices & Privileged Users
 - **When the policy triggers:**   
-When a user in the PAW Devices or Privileged User group attempts to access any cloud app with a sign in risk of Low/Medium/High, their sign in will be blocked. 
+When a user in the PAW Devices or Privileged User group attempts to access any cloud app with a user risk of Low/Medium/High, their sign in will be blocked. 
+
+## Paw - Sign-in Risk
+- **Setting Name:** Paw - Sign-in Risk
+- **Description:**   
+Prevents signing in if user has a sign-in risk of Low/Medium/High
+- **Why it is needed (what does it secure against):**   
+If a sign-in risk of Low/Medium/High is detected, it will block the sign in
+- **Who this applies to:**   
+Azure AD Groups: PAW Devices & Privileged Users
+- **When the policy triggers:**   
+When a user in the PAW Devices or Privileged User group attempts to access any cloud app with a sign-in risk of Low/Medium/High, their sign in will be blocked. 
