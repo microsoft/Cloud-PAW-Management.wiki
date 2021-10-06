@@ -13,6 +13,8 @@ To grant these permissions, you will need to have [Global Administrator](https:/
    Used to list all devices so that end users can select from a list instead of having to manually put in a GUID.
 - `DeviceManagementConfiguration.ReadWrite.All`   
    Used to manage configuration profiles and their assignments in MS Endpoint manager.   
+- `DeviceManagementServiceConfig.ReadWrite.All`   
+   Used to manage Autopilot Profiles and read Autopilot device data
 - `DeviceManagementManagedDevices.PrivilegedOperations.All`   
    Used to issue Wipe commands to devices
 - `DeviceManagementRBAC.ReadWrite.All`   
