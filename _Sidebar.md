@@ -33,7 +33,7 @@
     </li>
     <li>Policy List
         <ul>
-            <li><a href="./Conditional-Access-Policy">Conditional Access</a></li>
+            <li><a href="./Identity-Protection-Policy">Identity Protection</a></li>
         </ul>
     </li>
     <li>Dev Zone
