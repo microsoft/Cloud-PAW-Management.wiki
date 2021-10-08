@@ -2,7 +2,7 @@ Conditional Access Policies are critical to how Azure AD secures sign in.
 Below are the list of policies that are automatically deployed and why they are necessary for securing privileged access.
 
 Quick Links:
-- [Paw - Compliance](#paw---compliance)
+- [PAW - Compliance](#paw---compliance)
 - [Paw - User Risk](#paw---user-risk)
 - [Paw - Sign-in Risk](#paw---sign-in-risk)
 - [Paw - OS Enforcement](#paw---os-enforcement)
@@ -15,8 +15,9 @@ Quick Links:
 - [Paw - Session Persistence](#paw---session-persistence)
 - [Paw - Disable CA Resilience Downgrade](#paw---disable-ca-resilience-downgrade)
 
-## Paw - Compliance
-- **Setting Name:** Paw - Compliance
+## PAW - Compliance
+- **Setting Name:** PAW - Compliance
+- **Type of Policy:** Conditional Access   
 - **Description:**   
 Requires devices to be marked as compliant and requires MFA sign in
 - **Why it is needed (what does it secure against):**   
