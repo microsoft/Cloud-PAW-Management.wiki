@@ -9,8 +9,11 @@ To grant these permissions, you will need to have [Global Administrator](https:/
    Used to list all users so that they can be added to security groups and device configurations.
 - `Group.ReadWrite.All`   
    Used to Manage security group existence and their membership in Azure AD.
-- `Device.Read.All` and `DeviceManagementManagedDevices.Read.All`  
-   Used to list all devices so that end users can select from a list instead of having to manually put in a GUID.
+- `Device.ReadWrite.All`  
+   Used to list all AAD devices so that end users can select from a list instead of having to manually put in a GUID.   
+   Also used for tagging the extension attribute of the PAW device so that CA can pick it up properly on the hardware enforcement side of things.
+- `DeviceManagementManagedDevices.Read.All`
+   Used to list all AAD devices so that end users can select from a list instead of having to manually put in a GUID.
 - `DeviceManagementConfiguration.ReadWrite.All`   
    Used to manage configuration profiles and their assignments in MS Endpoint manager.   
 - `DeviceManagementServiceConfig.ReadWrite.All`   
