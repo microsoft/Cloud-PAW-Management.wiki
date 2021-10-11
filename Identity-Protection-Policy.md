@@ -155,9 +155,9 @@ If their is an outage in Azure AD, once a principals session expires they will n
 - **Description:**   
 Anytime Azure AD detects a change in signal on the session, such as location, IP address, permissions, it will reprocess the conditional access policies on the account
 - **Why it is needed (what does it secure against):**   
-This protects against credential theft attacks, session stealing, and users inadvertently trying to authenticate from prohibited locations. If a user is authenticated in a permitted location and then moves to a prohbitied location it will then end the session. 
+This protects against credential theft attacks, session stealing, and users inadvertently trying to authenticate from prohibited locations. If a user is authenticated in a permitted location and then moves to a prohibited location it will then end the session. 
 - **Who this applies to:**   
-Azure AD Groups: PAW Devices & Privileged Users
+Azure AD Groups: PAW Devices & Privileged Users or all users if already set.
 - **When the policy triggers:**   
 Anytime there is a change in signal on the token
 
