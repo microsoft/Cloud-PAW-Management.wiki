@@ -21,7 +21,6 @@
     </li>
     <li>Usage
         <ul>
-            <li><a href="./REST-API">REST API</a></li>
             <li>Architecture Auto Deployment (todo)</li>
             <li>PAW Lifecycle Management (todo)</li>
             <li>SILO Management (todo)</li>
@@ -29,6 +28,12 @@
             <li>In-app Permissions/RBAC/IAM (todo)</li>
             <li>Updating the App (todo)</li>
             <li><a href="./Workflows">Workflows</a></li>
+        </ul>
+    </li>
+    <li>REST API
+        <ul>
+            <li><a href="./PAW-Lifecycle-Management-API-Endpoints">Lifecycle Management</a></li>
+            <li><a href="./Debug-API-Endpoints">Debug Endpoints</a></li>
         </ul>
     </li>
     <li>Policy List
