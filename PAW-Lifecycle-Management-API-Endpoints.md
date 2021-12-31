@@ -1,11 +1,7 @@
 ### Overview
 
 The rest API is where all of the magic happens. The user interface calls methods on the Rest API. This allows for custom UIs to be built and external integrations.   
-This page will document the Rest API.
-
-Quick Links:
-- [Lifecycle Management](#lifecycle-management)
-- [Deployment Engine](#deployment-engine)
+This page will document the Lifecycle Management Engine's Rest API.
 
 ---
 
@@ -20,10 +16,3 @@ The lifecycle management engine has the below API Endpoints:
 - GET `/API/Lifecycle/PAW/<deviceID>/Assign/`
 - PATCH `/API/Lifecycle/PAW/<deviceID>/Assign/`
 - DELETE `/API/Lifecycle/PAW/<deviceID>/Assign/`
-
----
-
-## Deployment Engine
-
-The deployment engine has the below API Endpoints:
-- GET `/API/Deploy`
