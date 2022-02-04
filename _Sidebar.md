@@ -43,10 +43,12 @@
     </li>
     <li>Dev Zone
         <ul>
+            <li><a href="./OpenAPI-Spec">OpenAPI Specification</a></li>
             <li><a href="./Version-Roadmap">Version Roadmap</a></li>
             <li><a href="#">Contribution Guide</a> (todo)</li>
             <li><a href="./File-Structure">File Structure</a> (todo)</li>
             <li><a href="./Continuous-Integration">Continuous Integration</a></li>
+            <li><a href="./Custom-HTTP-Responses">Custom HTTP Responses</a></li>
         </ul>
     </li>
     <li>Troubleshooting (Coming Soon)</li>
