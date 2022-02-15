@@ -40,7 +40,7 @@ CLI usage for complete permissions assignment to a MI:
 ```PowerShell
 .\Grant-MIGraphPermission.ps1 -CLIMode -ObjectID "885c119e-caa1-4148-bc58-20e28ff4f3ce" -PermissionName "User.Read.All","Group.ReadWrite.All", "Device.ReadWrite.All", "DeviceManagementManagedDevices.Read.All","DeviceManagementConfiguration.ReadWrite.All","DeviceManagementServiceConfig.ReadWrite.All", "DeviceManagementManagedDevices.PrivilegedOperations.All", "DeviceManagementRBAC.ReadWrite.All", "RoleManagement.ReadWrite.Directory", "Policy.Read.All", "Policy.ReadWrite.ConditionalAccess"
 ```
-Where the parameter "ObjectID" is your Managed Identities' Object ID GUID.   
+Where the parameter "ObjectID"'s value is your Managed Identities' Object ID GUID.   
 "885c119e-caa1-4148-bc58-20e28ff4f3ce" is not a real value, please replace it.
 
 For more information about script usage, please run:
