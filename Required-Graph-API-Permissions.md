@@ -27,3 +27,23 @@ To grant these permissions, you will need to have [Global Administrator](https:/
 - `Policy.Read.All` and `Policy.ReadWrite.ConditionalAccess`   
    Used to manage the conditional access policies for individual users during the lifecycle management and for when the initial deployment occurs to implement health checks, and identity partitioning.   
 _`Policy.Read.All` is necessary due to a known issue with the current Graph API, in the future `Policy.ReadWrite.ConditionalAccess` is all that will be necessary: https://docs.microsoft.com/en-us/graph/known-issues#permissions_
+
+# Grant-MIGraphPermission Usage:
+The Grant MI Graph Permission PowerShell script is an easy way to bulk apply permissions to managed identities using either the command line or a graphical picker.   
+You can find the script here: [https://github.com/elliot-huffman/Powershell-Doodads/blob/main/Apps/Azure%20AD/Grant-MIGraphPermission.ps1](https://github.com/elliot-huffman/Powershell-Doodads/blob/main/Apps/Azure%20AD/Grant-MIGraphPermission.ps1)   
+You will need global admin rights or a role/rights that include the following MS GraphAPI permissions to apply the proper permissions to the Managed Identity:
+- Directory.Read.All
+- AppRoleAssignment.ReadWrite.All
+- Application.ReadWrite.All
+
+CLI usage for complete permissions assignment to a MI:
+```PowerShell
+.\Grant-MIGraphPermission.ps1 -CLIMode -ObjectID "885c119e-caa1-4148-bc58-20e28ff4f3ce" -PermissionName "User.Read.All","Group.ReadWrite.All", "Device.ReadWrite.All", "DeviceManagementManagedDevices.Read.All","DeviceManagementConfiguration.ReadWrite.All","DeviceManagementServiceConfig.ReadWrite.All", "DeviceManagementManagedDevices.PrivilegedOperations.All", "DeviceManagementRBAC.ReadWrite.All", "RoleManagement.ReadWrite.Directory", "Policy.Read.All", "Policy.ReadWrite.ConditionalAccess"
+```
+Where the parameter "ObjectID" is your Managed Identities' Object ID GUID.   
+"885c119e-caa1-4148-bc58-20e28ff4f3ce" is not a real value, please replace it.
+
+For more information about script usage, please run:
+```PowerShell
+Get-Help .\Grant-MIGraphPermission.ps1
+```
