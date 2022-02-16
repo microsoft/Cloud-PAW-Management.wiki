@@ -10,6 +10,6 @@ Jump to section:
 
 The configuration engine is responsible for keeping track of what the root SGs are and surfacing various configuration settings to the application.
 
-### _Start of diagram_   
-![Configuration Engine Initialization Workflow Diagram](https://raw.githubusercontent.com/microsoft/Cloud-PAW-Management/main/Docs/Assets/Config%20engine%20flowchart.svg)   
+### _Start of diagram_
+![Config engine flowchart](https://user-images.githubusercontent.com/5030490/154294024-169cb986-3819-43b5-b52f-58f2eadbb34c.svg)
 ### _End of diagram_
