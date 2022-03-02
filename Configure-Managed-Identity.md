@@ -26,7 +26,7 @@ Configure the [Environmental Variable: Managed Identity GUID](https://github.com
 Now that you have been created a Managed Identity, now we need to grant it the Graph API permissions.   
 Normally this is exceedingly difficult as you must manually call graph API commands to assign the permissions.   
 No fear, PowerShell is here! Check out this PowerShell app:
-https://github.com/elliot-huffman/Powershell-Doodads/blob/Dev-work/Apps/Azure%20AD/Grant-MIGraphPermission.ps1
+https://github.com/elliot-huffman/Powershell-Doodads/blob/main/Apps/Azure%20AD/Grant-MIGraphPermission.ps1
 
 The PowerShell app will graphically list all the managed identities, let you select one, then graphically list all the Graph API permissions you can assign it.   
 Assign the permissions listed here:   
