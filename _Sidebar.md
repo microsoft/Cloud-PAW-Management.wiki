@@ -28,7 +28,7 @@
             <li>In-app Permissions/RBAC/IAM (todo)</li>
             <li>Updating the App (todo)</li>
             <li><a href="./Workflows">Workflows</a></li>
-            <li>Troubleshooting (todo)</li>
+            <li><a href="./Troubleshooting">Troubleshooting</a></li>
         </ul>
     </li>
     <li>REST API
