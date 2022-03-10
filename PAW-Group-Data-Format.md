@@ -37,7 +37,7 @@ This is a string that represents the type of PAW that was commissioned.
 When a PAW is commissioned, it can only be commissioned as a specific type of PAW.   
 This field will be used with the update and deployment engines for manageability.   
 This field will also be useful for auditing, reporting, and searching.   
-This field only accepts the following values: `Privileged`, `Developer`, `Tactical-DART`, `Tactical-CR`, or `Tactical-RRR`.
+This field only accepts the following values: `Privileged`, `Developer`, or `Tactical`.
 
 **Example:**   
 `Type=Privileged`
