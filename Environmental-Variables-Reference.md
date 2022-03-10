@@ -19,7 +19,7 @@
 This is the Intune Scope tag that the app will be used to store the app's configurations (in the description) and to isolate its configurations from other scopes to enforce least privilege.   
 If the scope tag does not exist, it will be created automatically.
 * Example:   
-`Cloud-PAW-Management-App`
+`Privileged-Security-Management-App`
 
 ---
 
