@@ -5,7 +5,7 @@ Quick Links:
 - [PAW - Compliance](#paw---compliance)
 - [PAW - User Risk](#paw---user-risk)
 - [PAW - Sign-in Risk](#paw---sign-in-risk)
-- [Paw - OS Enforcement](#paw---os-enforcement)
+- [PAW - OS Enforcement](#paw---os-enforcement)
 - [PAW - Location](#paw---location)
 - [PAW - Legacy Auth](#paw---legacy-auth)
 - [PAW - Hardware Enforcement](#paw---hardware-enforcement)
