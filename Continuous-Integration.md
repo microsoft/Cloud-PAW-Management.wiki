@@ -8,3 +8,4 @@ Coming Soon!
 - Auto Dependency Management (todo)
 - Linter integration (todo)
 - Accessibility checker (todo)
+- Installer Auto Build
