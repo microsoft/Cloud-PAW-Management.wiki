@@ -1,17 +1,17 @@
 ### The environmental variables that are used to configure the web app are as follows:
 
-* [Scope_Tag](#Scope_Tag)
-* [Client_GUID](#Client_GUID)
-* [Client_Secret](#Client_Secret)
-* [Tenant_ID](#Tenant_ID)
-* [Managed_ID_GUID](#Managed_ID_GUID)
-* [KeyVault_Name](#KeyVault_Name)
-* [KeyVault_Secret](#KeyVault_Secret)
-* [Debug](#Debug)
+* [PSM_Scope_Tag](#PSM_Scope_Tag)
+* [PSM_Client_GUID](#PSM_Client_GUID)
+* [PSM_Client_Secret](#PSM_Client_Secret)
+* [PSM_Tenant_ID](#PSM_Tenant_ID)
+* [PSM_Managed_ID_GUID](#PSM_Managed_ID_GUID)
+* [PSM_KeyVault_Name](#PSM_KeyVault_Name)
+* [PSM_KeyVault_Secret](#PSM_KeyVault_Secret)
+* [PSM_Debug](#PSM_Debug)
 
 ---
 
-## Scope_Tag
+## PSM_Scope_Tag
 
 * Mandatory: `true`
 * Expected string format: `String`
@@ -23,7 +23,7 @@ If the scope tag does not exist, it will be created automatically.
 
 ---
 
-## Client_GUID
+## PSM_Client_GUID
 
 * Mandatory: `true`, unless using a `Managed Identity`
 * Expected string format: `GUID`, no braces
@@ -34,9 +34,9 @@ The Client GUID is the Application (client) ID of the application registration i
 
 ---
 
-## Client_Secret
+## PSM_Client_Secret
 
-* Mandatory: `true`, unless specifying the `KeyVault_Name` and `KeyVault_Secret` values or using a `Managed Identity`
+* Mandatory: `true`, unless specifying the `PSM_KeyVault_Name` and `PSM_KeyVault_Secret` values or using a `Managed Identity`
 * Expected string format: `String`
 * Description:   
 The Client Secret variable is the password that was generated in the application registration.   
@@ -46,7 +46,7 @@ This value is not required when using the Key Vault name and Key Vault Secret co
 
 ---
 
-## Tenant_ID
+## PSM_Tenant_ID
 
 * Mandatory: `true`, unless using a `Managed Identity`
 * Expected string format: `GUID`, no braces
@@ -57,7 +57,7 @@ This is the ID of the tenant that the application registration is registered in.
 
 ---
 
-## Managed_ID_GUID
+## PSM_Managed_ID_GUID
 
 * Mandatory: `false`
 * Expected string format: `GUID`, no braces
@@ -71,28 +71,28 @@ If this variable is specified, the system will attempt to retrieve a access toke
 
 ---
 
-## KeyVault_Name
+## PSM_KeyVault_Name
 * Mandatory: `false`
 * Expected string format: `String`
 * Description:   
-The unique name of the Azure Key Vault that contains the app registration secret that you want the app to authenticate with. If you configure the `Client_Secret` and the `KeyVault_Name` at the same time, the application will throw an error as this it is a security risk to have a plain text secret stored in the app configs when a perfectly good Azure Key Vault is available. Environmental variables are not meant for storing secret materials, Key Vaults are meant for storing secret materials.   
+The unique name of the Azure Key Vault that contains the app registration secret that you want the app to authenticate with. If you configure the `PSM_Client_Secret` and the `PSM_KeyVault_Name` at the same time, the application will throw an error as this it is a security risk to have a plain text secret stored in the app configs when a perfectly good Azure Key Vault is available. Environmental variables are not meant for storing secret materials, Key Vaults are meant for storing secret materials.   
 This configuration is not necessary if using Managed Identity to authenticate. Managed Identity is the best way to authenticate as there is no secret material for a malicious entity to steal.
 * Example:   
 `org-key-vault-hsm`
 
 ---
 
-## KeyVault_Secret
+## PSM_KeyVault_Secret
 * Mandatory: `false`
 * Expected string format: `String`
 * Description:   
-The name of the secret in the Azure Key Vault that you specified in the `KeyVault_Name` option. This option is only evaluated if the `KeyVault_Name` is configured.
+The name of the secret in the Azure Key Vault that you specified in the `PSM_KeyVault_Name` option. This option is only evaluated if the `PSM_KeyVault_Name` is configured.
 * Example:   
 `app-reg-secret`
 
 ---
 
-## Debug
+## PSM_Debug
 
 * Mandatory: `false`
 * Expected string format: Boolean
