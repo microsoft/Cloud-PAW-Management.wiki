@@ -10,7 +10,7 @@ The Managed Identity can be created in one of two formats:
 
 Both have benefits for different architectures.   
 A `System Assigned Managed Identity` is good for a single instance of an app and requires less configurations but it is less scalable.   
-A `User Assigned Managed Identity` is good for when you want to scale the app to many instances in separate app services but requires a configuration on each app service instance.
+A `User Assigned Managed Identity` is good for when you want to scale the app to many instances in separate app services but keep a single identity for all app service instances.
 
 See this article for a complete comparison of the two deployment methods:   
 https://docs.microsoft.com/en-us/azure/active-directory/managed-identities-azure-resources/overview#managed-identity-types
