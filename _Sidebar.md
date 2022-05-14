@@ -23,7 +23,7 @@
         <ul>
             <li>Architecture Auto Deployment (todo)</li>
             <li>PAW Lifecycle Management (todo)</li>
-            <li>SILO Management (todo)</li>
+            <li>Silo Management (todo)</li>
             <li>Configuration Health Check (todo)</li>
             <li>In-app Permissions/RBAC/IAM (todo)</li>
             <li>Updating the App (todo)</li>
