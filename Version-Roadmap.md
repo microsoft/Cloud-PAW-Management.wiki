@@ -14,7 +14,7 @@ E.g. additional documentation.
 1. [Lifecycle Management](#Lifecycle-Management)
 2. [User Interface](#User-Interface)
 3. [Auto Deployment](#Auto-Deployment) 
-4. [SILO Model](#SILO-Model)
+4. [Silo Model](#Silo-Model)
 5. [In App User Roles](#In-App-User-Roles)
 6. [On-Prem Support](#On-Prem-Support)
 7. [Updater](#Updater)
@@ -53,7 +53,7 @@ The UI will be designed with Microsoft Fluent Design to feel more like a modern 
 User interface will use a local version of https://www.microsoft.com/design/fluent/#/web.   
 That is, it will not web-request the resources from the external source. It will be hosted locally within the app to minimize potential exploits.
 
-The UI will be as simple as possible to make it easy to manage and implement the PAW/SILO models.
+The UI will be as simple as possible to make it easy to manage and implement the PAW/silo models.
 
 ---
 
@@ -70,14 +70,14 @@ Things that would be deployed include:
 * Enrollment Policies
 * Conditional Access
 * Credential Partitioning
-* SILO model (when it is implemented in the app, won't be initially available)
+* Silo model (when it is implemented in the app, won't be initially available)
 
 ---
 
-## SILO Model
+## Silo Model
 
-The SILO model is a way to manage Just Enough Administration (JEA) and Just In-Time (JIT) Permissions as well as software availability on the device.   
-The SILO model will include its own hierarchy of SGs with two verticals, one for permeant configurations and apps that get applied to the identity and the other is the just in time elevation to be able to leverage the use of the apps and configs that get applied.
+The silo model is a way to manage Just Enough Administration (JEA) and Just In-Time (JIT) Permissions as well as software availability on the device.   
+The silo model will include its own hierarchy of SGs with two verticals, one for permeant configurations and apps that get applied to the identity and the other is the just in time elevation to be able to leverage the use of the apps and configs that get applied.
 
 Not all workloads support JIT.   
 E.G. Serial connection to networking systems (not SSH).   
@@ -89,7 +89,7 @@ In these cases acceptable risk needs to be evaluated/re-evaluated as these workl
 ## In App User Roles
 
 Users can be configured to have access to only certain sections of the app.   
-This is also be useful for delegating control over certain logical containers such as SILOs to certain groups.   
+This is also useful for delegating control over certain logical containers such as silos to certain groups.   
 This helps with IAM logical scalability, not just the hosting platform scalability.
 
 Three levels of delegation are supported:
