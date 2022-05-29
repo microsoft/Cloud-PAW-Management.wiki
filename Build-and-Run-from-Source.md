@@ -14,7 +14,8 @@ Quick Links:
 
 1. Clone/Download the project
 `git clone https://github.com/microsoft/Privileged-Security-Management.git` or using GitHub Desktop:
-![Screenshot of GitHub Desktop's clone repo dialog box with the project's git URL in one of the text fields.](https://user-images.githubusercontent.com/5030490/170869202-1a69c8a0-645f-4b24-a6c4-ff4aed48a459.png)
+<img src="https://user-images.githubusercontent.com/5030490/170869202-1a69c8a0-645f-4b24-a6c4-ff4aed48a459.png" alt="Screenshot of GitHub Desktop's clone repo dialog box with the project's git URL in one of the text fields." width="600" />
+
 
 2. Install the latest LTS build of Node.JS: https://nodejs.org/en/download/
 3. (Optional) Install [PKG](https://www.npmjs.com/package/pkg) to be able to generate EXE/Linux Bin files: `npm install -g pkg`
@@ -71,7 +72,7 @@ npm run build
 ### Build the Windows Installers
 
 The Windows installers are built using the [Advanced Installer](https://www.advancedinstaller.com/) app from Caphyon.   
-![Advanced Installer Logo](https://user-images.githubusercontent.com/5030490/170872220-f7de7645-ec20-46df-846a-d74f685bbab5.png)
+<img src="https://user-images.githubusercontent.com/5030490/170872220-f7de7645-ec20-46df-846a-d74f685bbab5.png" alt="Advanced Installer Logo" width="500" />
 
 An `Enterprise` or higher [license](https://www.advancedinstaller.com/purchase.html) is required as custom dialogs are used to keep the `MSI` and `EXE` installers on brand. Since this is an open-source project, Caphyon has very generously granted us an `Architect` license to build our installers via Ci/CD with [GitHub Actions](https://github.com/microsoft/Privileged-Security-Management/blob/main/.github/workflows/Build-Binaries.yml).
 
