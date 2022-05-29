@@ -5,7 +5,7 @@
             <li><a href="./Deploy-to-Container">Deploy to Container</a> (todo)</li>
             <li><a href="./Deploy-to-Windows">Deploy to Windows</a> (todo)</li>
             <li><a href="./Deploy-to-Linux">Deploy to Linux</a> (todo)</li>
-            <li><a href="./Deploy-from-Source">Deploy From Source</a> (todo)</li>
+            <li><a href="./Build-and-Run-from-Source">Deploy/Run From Source</a></li>
             <li><a href="./Required-Graph-API-Permissions">Required Graph API Permissions</a></li>
         </ul>
     </li>
