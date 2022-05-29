@@ -13,12 +13,18 @@ Quick Links:
 ### Prep the Files
 
 1. Clone/Download the project
-`git clone https://github.com/microsoft/Privileged-Security-Management.git` or using GitHub Desktop:
+```batchfile
+git clone https://github.com/microsoft/Privileged-Security-Management.git
+```
+or using GitHub Desktop:   
 <img src="https://user-images.githubusercontent.com/5030490/170869202-1a69c8a0-645f-4b24-a6c4-ff4aed48a459.png" alt="Screenshot of GitHub Desktop's clone repo dialog box with the project's git URL in one of the text fields." width="600" />
 
 
 2. Install the latest LTS build of Node.JS: https://nodejs.org/en/download/
-3. (Optional) Install [PKG](https://www.npmjs.com/package/pkg) to be able to generate EXE/Linux Bin files: `npm install -g pkg`
+3. (Optional) Install [PKG](https://www.npmjs.com/package/pkg) to be able to generate EXE/Linux Bin files:
+```batchfile
+npm install -g pkg
+```
 
 ---
 
