@@ -12,6 +12,7 @@
     <li>Configuration
         <ul>
             <li><a href="./Configure-Managed-Identity">Managed Identity</a></li>
+            <li><a href="#">App Registration (Coming Soon)</a></li>
             <li><a href="./Environmental-Variables-Reference">Environmental Variables Reference</a></li>
             <li><a href="./Scope-Tag-Data-Format">Scope Tag Data Format</a></li>
             <li><a href="./PAW-Group-Data-Format">PAW Group Data Format</a></li>
