@@ -5,7 +5,7 @@ Quick Links:
 * [Prep the Files](#prep-the-files)
 * [Build the Server](#build-the-server)
 * [Build the UI](#build-the-ui)
-* [Build the Windows Installers](#build-the-windows-installers)
+* [(Optional) Build the Windows Installers](#optional-build-the-windows-installers)
 * [Final Remarks](#final-remarks)
 
 ---
@@ -42,7 +42,8 @@ npm install
 npm run build
 ```
 
-And you are done! You can start the server by running:
+Now you can run the server 😎   
+You can start the server by running:
 ```batchfile
 npm start
 ```
@@ -69,7 +70,7 @@ npm run build
 ```
 ---
 
-### Build the Windows Installers
+### (Optional) Build the Windows Installers
 
 The Windows installers are built using the [Advanced Installer](https://www.advancedinstaller.com/) app from Caphyon.   
 <img src="https://user-images.githubusercontent.com/5030490/170872220-f7de7645-ec20-46df-846a-d74f685bbab5.png" alt="Advanced Installer Logo" width="500" />
@@ -79,7 +80,7 @@ An `Enterprise` or higher [license](https://www.advancedinstaller.com/purchase.h
 To Build the `EXE` and `MSI` installers, you can run the below CLI command in advanced installer.   
 The `EXE` version needs to be built first as the `EXE` build process will delete any existing `MSI` as an `MSI` object is generated as part of the `EXE` build process and subsequently deleted for resource clean up reasons. So, by building the `EXE` first then the `MSI`, you will have both in the `dist` folder.
 
-Before building the Installers, the raw Windows EXE needs to be generated from PKG as the Advanced Installer system is configured to package it up.
+Before building the Installers, the raw Windows `EXE` needs to be generated from PKG as the Advanced Installer system is configured to package it up.
 
 > Note:
 > The Advanced Installer executables are located here by default on a 64-Bit Windows computer:   
