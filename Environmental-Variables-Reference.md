@@ -1,5 +1,6 @@
 ### The environmental variables that are used to configure the web app are as follows:
 
+* [PSM_Headless](#PSM_Headless)
 * [PSM_Scope_Tag](#PSM_Scope_Tag)
 * [PSM_Client_GUID](#PSM_Client_GUID)
 * [PSM_Client_Secret](#PSM_Client_Secret)
@@ -8,6 +9,19 @@
 * [PSM_KeyVault_Name](#PSM_KeyVault_Name)
 * [PSM_KeyVault_Secret](#PSM_KeyVault_Secret)
 * [PSM_Debug](#PSM_Debug)
+
+---
+
+## PSM_Headless
+* Mandatory: `false`
+* Expected string format: `Boolean`
+* Description:   
+This setting allows the host to specify if the server will operate in headless mode (API only).   
+Technically, this setting toggles the server to host up the static UI folder or not. If the toggle is set to `true` the server will ignore the UI folder. If the value is anything but `true` the UI folder will be served as normal. The default behavior is to serve the UI folder.   
+It is generally more secure to run without a UI as it reduces surface area for attack, but this will dramatically reduce the user experience and this project's mission is to improve user experience.
+* Example:   
+`true`
+
 
 ---
 
