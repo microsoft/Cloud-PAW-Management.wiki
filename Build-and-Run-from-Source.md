@@ -72,7 +72,7 @@ npm run build
 
 ### (Optional) Build the Windows Installers
 
-The Windows installers are built using the [Advanced Installer](https://www.advancedinstaller.com/) app from Caphyon.   
+The Windows installers are built using the [Advanced Installer](https://www.advancedinstaller.com/) tool from Caphyon.   
 <img src="https://user-images.githubusercontent.com/5030490/170872220-f7de7645-ec20-46df-846a-d74f685bbab5.png" alt="Advanced Installer Logo" width="500" />
 
 An `Enterprise` or higher [license](https://www.advancedinstaller.com/purchase.html) is required as custom dialogs are used to keep the `MSI` and `EXE` installers on brand. Since this is an open-source project, Caphyon has very generously granted us an `Architect` license to build our installers via Ci/CD with [GitHub Actions](https://github.com/microsoft/Privileged-Security-Management/blob/main/.github/workflows/Build-Binaries.yml).
