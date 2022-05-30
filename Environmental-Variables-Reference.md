@@ -27,13 +27,14 @@ It is generally more secure to run without a UI as it reduces surface area for a
 
 ## PSM_Scope_Tag
 
-* Mandatory: `true`
+* Mandatory: `false`
 * Expected string format: `String`
 * Description:   
-This is the Intune Scope tag that the app will be used to store the app's configurations (in the description) and to isolate its configurations from other scopes to enforce least privilege.   
-If the scope tag does not exist, it will be created automatically.
+This is the Endpoint Manager Scope tag that the app will be used to store the app's configurations (in the description) and to isolate its configurations from other scopes to enforce least privilege.   
+If the scope tag does not exist, it will be created automatically.   
+The default value if not specified is `Privileged-Security-Management`.
 * Example:   
-`Privileged-Security-Management-App`
+`PSM-App`
 
 ---
 
