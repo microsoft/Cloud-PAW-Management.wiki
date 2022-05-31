@@ -8,6 +8,7 @@
 * [PSM_Managed_ID_GUID](#PSM_Managed_ID_GUID)
 * [PSM_KeyVault_Name](#PSM_KeyVault_Name)
 * [PSM_KeyVault_Secret](#PSM_KeyVault_Secret)
+* [PSM_AuthorityHost](#PSM_AuthorityHost)
 * [PSM_Debug](#PSM_Debug)
 
 ---
@@ -104,6 +105,21 @@ This configuration is not necessary if using Managed Identity to authenticate. M
 The name of the secret in the Azure Key Vault that you specified in the `PSM_KeyVault_Name` option. This option is only evaluated if the `PSM_KeyVault_Name` is configured.
 * Example:   
 `app-reg-secret`
+
+---
+
+## PSM_AuthorityHost
+* Mandatory: `false`
+* Expected string format: `String`
+* Allowed values: `AzureChina`, `AzureGermany`, `AzureGovernment`, `AzurePublicCloud`
+* Description:   
+This feature is not implemented.   
+This setting will eventually allow you to select which sovereign cloud to authenticate and operate against.   
+See this page for more details on what each option means: [https://docs.microsoft.com/en-us/javascript/api/@azure/identity/azureauthorityhosts?view=azure-node-latest](https://docs.microsoft.com/en-us/javascript/api/@azure/identity/azureauthorityhosts?view=azure-node-latest)
+* Example:   
+`AzureGovernment`
+
+Coming soon!
 
 ---
 
