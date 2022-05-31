@@ -109,17 +109,18 @@ The name of the secret in the Azure Key Vault that you specified in the `PSM_Key
 ---
 
 ## PSM_AuthorityHost
+**Coming soon!**
 * Mandatory: `false`
 * Expected string format: `String`
 * Allowed values: `AzureChina`, `AzureGermany`, `AzureGovernment`, `AzurePublicCloud`
 * Description:   
-This feature is not implemented.   
+**This feature is not implemented.**   
 This setting will eventually allow you to select which sovereign cloud to authenticate and operate against.   
 See this page for more details on what each option means: [https://docs.microsoft.com/en-us/javascript/api/@azure/identity/azureauthorityhosts?view=azure-node-latest](https://docs.microsoft.com/en-us/javascript/api/@azure/identity/azureauthorityhosts?view=azure-node-latest)
 * Example:   
 `AzureGovernment`
 
-Coming soon!
+**Coming soon!**
 
 ---
 
